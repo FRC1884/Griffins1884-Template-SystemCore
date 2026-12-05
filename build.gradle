@@ -151,9 +151,9 @@ tasks.register("downloadVendorJars") {
         libsDir.mkdirs()
 
         def jars = [
-                "simV2.jar",
-                "sim3d.jar",
-                "dyn4j-6.0.0.jar"
+            "simV2.jar",
+            "sim3d.jar",
+            "dyn4j-6.0.0.jar"
         ]
         jars.each { jarName ->
             def targetFile = file("$libsDir/$jarName")

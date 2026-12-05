@@ -1,5 +1,10 @@
 package org.Griffins1884.frc2027.util.swerve;
 
+import static org.Griffins1884.frc2027.util.EqualsUtil.*;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Optional;
 import lombok.Builder;
 import lombok.RequiredArgsConstructor;
 import lombok.experimental.ExtensionMethod;
@@ -11,12 +16,6 @@ import org.wpilib.math.geometry.Twist2d;
 import org.wpilib.math.kinematics.ChassisVelocities;
 import org.wpilib.math.kinematics.SwerveDriveKinematics;
 import org.wpilib.math.kinematics.SwerveModuleVelocity;
-
-import java.util.ArrayList;
-import java.util.List;
-import java.util.Optional;
-
-import static org.Griffins1884.frc2027.util.EqualsUtil.*;
 
 /**
  * "Inspired" by FRC team 254. See the license file in the root directory of this project.
