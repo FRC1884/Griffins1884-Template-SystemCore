@@ -100,6 +100,8 @@ dependencies {
 
     testCompileOnly 'org.projectlombok:lombok:1.18.38'
     testAnnotationProcessor 'org.projectlombok:lombok:1.18.38'
+
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
 }
 
 repositories {
