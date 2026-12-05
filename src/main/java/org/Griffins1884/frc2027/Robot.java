@@ -4,7 +4,6 @@
 
 package org.Griffins1884.frc2027;
 
-import org.wpilib.command2.Command;
 import org.wpilib.command2.CommandScheduler;
 import org.wpilib.framework.TimedRobot;
 
@@ -14,7 +13,6 @@ import org.wpilib.framework.TimedRobot;
  * this project, you must also update the Main.java file in the project.
  */
 public class Robot extends TimedRobot {
-  private Command autonomousCommand;
 
   private final RobotContainer robotContainer;
 
@@ -51,16 +49,8 @@ public class Robot extends TimedRobot {
   @Override
   public void disabledPeriodic() {}
 
-  /** This autonomous runs the autonomous command selected by your {@link RobotContainer} class. */
   @Override
-  public void autonomousInit() {
-    autonomousCommand = robotContainer.getAutonomousCommand();
-
-    // schedule the autonomous command (example)
-    if (autonomousCommand != null) {
-      CommandScheduler.getInstance().schedule(autonomousCommand);
-    }
-  }
+  public void autonomousInit() {}
 
   /** This function is called periodically during autonomous. */
   @Override
@@ -68,13 +58,7 @@ public class Robot extends TimedRobot {
 
   @Override
   public void autonomousExit() {
-    // This makes sure that the autonomous stops running when
-    // autonomous mode ends. If you want the autonomous to
-    // continue until interrupted by another command, remove
-    // this line or comment it out.
-    if (autonomousCommand != null) {
-      autonomousCommand.cancel();
-    }
+    // This makes sure that the autonomous stops running when autonomous mode ends.
   }
 
   /** This function is called once each time the robot enters operator control. */

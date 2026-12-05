@@ -1,4 +1,3 @@
 package org.Griffins1884.frc2027;
 
-public class Config {
-}
+public class Config {}
