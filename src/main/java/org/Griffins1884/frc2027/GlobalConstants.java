@@ -13,7 +13,29 @@ package org.Griffins1884.frc2027;
  * constants are needed, to reduce verbosity.
  */
 public final class GlobalConstants {
-  public static class OperatorConstants {
-    public static final int DRIVER_CONTROLLER_PORT = 0;
+  public static final RobotMode MODE = RobotMode.SIM;
+  public static final RobotType ROBOT = RobotType.SIMBOT;
+  public static final LoggingMode LOGGING_MODE = LoggingMode.COMP;
+  public static final double ODOMETRY_FREQUENCY = 250.0;
+
+  public static boolean TUNING_MODE = true;
+
+  public static enum RobotMode {
+    /** Running on a real robot. */
+    REAL,
+    /** Running a physics simulator. */
+    SIM,
+    /** Replaying from a log file. */
+    REPLAY,
+  }
+
+  public static enum RobotType {
+    COMPBOT,
+    SIMBOT
+  }
+
+  public static enum LoggingMode {
+    DEBUG,
+    COMP
   }
 }
