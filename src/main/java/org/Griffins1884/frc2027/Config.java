@@ -2,6 +2,8 @@ package org.Griffins1884.frc2027;
 
 import static org.Griffins1884.frc2027.GlobalConstants.ROBOT;
 
+import org.Griffins1884.frc2027.OI.*;
+
 public final class Config {
   public static final class Subsystems {
     // Added Booleans for enabled and disabled subsystems here
@@ -31,9 +33,9 @@ public final class Config {
     public static final DriverControllerType SIMBOT_DRIVER =
         DriverControllerType.SIM_XBOX_UNIVERSAL;
 
-    //        public static DriverMap getDriverController() {
-    //            return createDriverController(resolveFallbackControllerType());
-    //        }
+    public static DriverMap getDriverController() {
+      return createDriverController(resolveFallbackControllerType());
+    }
 
     private static DriverControllerType resolveFallbackControllerType() {
       return switch (ROBOT) {
@@ -42,13 +44,13 @@ public final class Config {
       };
     }
 
-    //        private static DriverMap createDriverController(DriverControllerType type) {
-    //            return switch (type) {
-    //                case XBOX -> new XboxDriverMap(DRIVER_PORT);
-    //                case PS4, PS5 -> new PS5DriverMap(DRIVER_PORT);
-    //                case PS5_PRO -> new PS5ProDriverMap(DRIVER_PORT);
-    //                case SIM_XBOX_UNIVERSAL -> new SimXboxUniversalMap(DRIVER_PORT);
-    //            };
-    //        }
+    private static DriverMap createDriverController(DriverControllerType type) {
+      return switch (type) {
+        case XBOX -> new XboxDriverMap(DRIVER_PORT);
+        case PS4, PS5 -> new PS5DriverMap(DRIVER_PORT);
+        case PS5_PRO -> new PS5ProDriverMap(DRIVER_PORT);
+        case SIM_XBOX_UNIVERSAL -> new SimXboxUniversalMap(DRIVER_PORT);
+      };
+    }
   }
 }

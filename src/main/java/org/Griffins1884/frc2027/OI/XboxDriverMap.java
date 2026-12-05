@@ -1,15 +1,10 @@
 package org.Griffins1884.frc2027.OI;
 
-import org.wpilib.command2.Command;
-import org.wpilib.command2.Commands;
-import org.wpilib.command2.ParallelCommandGroup;
-import org.wpilib.command2.button.CommandXboxController;
-import org.wpilib.command2.button.Trigger;
+import static org.wpilib.driverstation.GenericHID.RumbleType.*;
 
 import java.util.function.DoubleSupplier;
-
-import static org.wpilib.command2.Commands.startEnd;
-import static org.wpilib.driverstation.GenericHID.RumbleType.*;
+import org.wpilib.command2.button.CommandXboxController;
+import org.wpilib.command2.button.Trigger;
 
 public class XboxDriverMap extends CommandXboxController implements DriverMap {
   /**

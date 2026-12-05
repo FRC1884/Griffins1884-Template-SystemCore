@@ -1,9 +1,8 @@
 package org.Griffins1884.frc2027.OI;
 
-import org.wpilib.driverstation.GenericHID;
-
 import java.util.Locale;
 import java.util.Map;
+import org.wpilib.driverstation.GenericHID;
 
 enum DriverControllerLayout {
   XBOX(
