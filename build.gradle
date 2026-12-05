@@ -143,6 +143,42 @@ tasks.named('check') {
     dependsOn tasks.named('spotlessCheck')
 }
 
+tasks.register("downloadVendorJars") {
+    doLast {
+        def libsDir = file("$projectDir/libs")
+        libsDir.mkdirs()
+
+        def jars = [
+                "simV2.jar",
+                "sim3d.jar",
+                "dyn4j-6.0.0.jar"
+        ]
+        jars.each { jarName ->
+            def targetFile = file("$libsDir/$jarName")
+            if (!targetFile.exists()) {
+                println "Downloading $jarName from GitHub..."
+                def url = "https://github.com/FRC1884/Griffins1884-Template-SystemCore/releases/download/v0.1.0.0-alpha/$jarName"
+                def urlObj = java.net.URI.create(url).toURL()
+
+                // Fixed: Use Groovy's bytes property assignment
+                targetFile.bytes = urlObj.bytes
+            }
+        }
+    }
+}
+
+tasks.named("build") {
+    dependsOn("downloadVendorJars")
+}
+
+tasks.named("compileJava"){
+    dependsOn("downloadVendorJars")
+}
+
+tasks.named("compileTestJava"){
+    dependsOn("downloadVendorJars")
+}
+
 // Simulation configuration (e.g. environment variables).
 wpi.sim.addGui().defaultEnabled = true
 wpi.sim.addDriverstation()
