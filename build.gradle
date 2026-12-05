@@ -82,6 +82,31 @@ dependencies {
 
     testImplementation 'org.junit.jupiter:junit-jupiter:5.10.1'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+
+    implementation "org.ejml:ejml-simple:0.44.0"
+
+    implementation "com.fasterxml.jackson.core:jackson-annotations:2.19.2"
+    implementation "com.fasterxml.jackson.core:jackson-core:2.19.2"
+    implementation "com.fasterxml.jackson.core:jackson-databind:2.19.2"
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.22.4'
+    implementation 'com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.22.4'
+    implementation 'com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.22.4'
+
+    compileOnly 'org.projectlombok:lombok:1.18.38'
+    annotationProcessor 'org.projectlombok:lombok:1.18.38'
+
+    testCompileOnly 'org.projectlombok:lombok:1.18.38'
+    testAnnotationProcessor 'org.projectlombok:lombok:1.18.38'
+}
+
+repositories {
+    mavenCentral()
+    maven {
+        url "https://frcmaven.wpi.edu/artifactory/development"
+    }
+    maven {
+        url "https://frcmaven.wpi.edu/artifactory/release"
+    }
 }
 
 test {
