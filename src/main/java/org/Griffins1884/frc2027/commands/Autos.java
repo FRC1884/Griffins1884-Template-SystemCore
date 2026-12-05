@@ -2,11 +2,11 @@
 // Open Source Software; you can modify and/or share it under the terms of
 // the WPILib BSD license file in the root directory of this project.
 
-package first.robot.commands;
+package org.Griffins1884.frc2027.commands;
 
 import org.wpilib.command2.Command;
 import org.wpilib.command2.Commands;
-import first.robot.subsystems.ExampleSubsystem;
+import org.Griffins1884.frc2027.subsystems.ExampleSubsystem;
 
 public final class Autos {
   /** Example static factory for an autonomous command. */

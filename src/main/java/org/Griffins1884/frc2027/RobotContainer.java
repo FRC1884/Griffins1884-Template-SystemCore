@@ -2,15 +2,15 @@
 // Open Source Software; you can modify and/or share it under the terms of
 // the WPILib BSD license file in the root directory of this project.
 
-package first.robot;
+package org.Griffins1884.frc2027;
 
 import org.wpilib.command2.Command;
 import org.wpilib.command2.button.CommandGamepad;
 import org.wpilib.command2.button.Trigger;
-import first.robot.Constants.OperatorConstants;
-import first.robot.commands.Autos;
-import first.robot.commands.ExampleCommand;
-import first.robot.subsystems.ExampleSubsystem;
+import org.Griffins1884.frc2027.GlobalConstants.OperatorConstants;
+import org.Griffins1884.frc2027.commands.Autos;
+import org.Griffins1884.frc2027.commands.ExampleCommand;
+import org.Griffins1884.frc2027.subsystems.ExampleSubsystem;
 
 /**
  * This class is where the bulk of the robot should be declared. Since Command-based is a
