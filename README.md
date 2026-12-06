@@ -1,1 +1,17 @@
-# Griffins1884-Template-SystemCore
+# Griffins1884 Template
+
+This is the Season 2027 Ready template for Griffins 1884
+-
+It contains:
+- Swerve Simulation + Real Hardware
+- RobotContainer
+- Superstructure
+- Robot.java (LoggedRobot based on Commands V2 Architecure)
+- Vision
+
+Functionality:
+- Simulation using AdvantageScope
+- Logged Robot Base ready for Development in 2027
+
+***Last Updated: 12/6/2026***
+***Current WPILIB Version: 2028_alpha8***
