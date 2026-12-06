@@ -8,6 +8,7 @@ It contains:
 - Superstructure
 - Robot.java (LoggedRobot based on Commands V2 Architecure)
 - Vision
+- Support for PathPlanner + Choreo Autos
 
 Functionality:
 - Simulation using AdvantageScope
