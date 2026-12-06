@@ -40,8 +40,6 @@ public class Superstructure extends SubsystemBase {
   private boolean autonomousHoldEnabled = false;
   private SuperState lastChooserSelection = null;
   private boolean manualControlActive = false;
-  private boolean wasTeleopEnabled = false;
-  private boolean wasAutonomousEnabled = false;
 
   private Supplier<Optional<Pose2d>> autoStartPoseSupplier = Optional::empty;
 
