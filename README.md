@@ -1,4 +1,4 @@
-# Griffins1884 Template
+# Griffins 1884 Repository Template
 
 This is the Season 2027 Ready template for Griffins 1884
 -
