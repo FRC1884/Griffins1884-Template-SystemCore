@@ -7,7 +7,7 @@ It contains:
 - RobotContainer
 - Superstructure
 - Robot.java (LoggedRobot based on Commands V2 Architecure)
-- Vision
+- Vision (Limelight is supported in REAL mode and PhotonVision in SIM mode)
 - Support for PathPlanner + Choreo Autos
 
 Functionality:

@@ -65,6 +65,10 @@ dependencies {
     annotationProcessor wpi.java.deps.wpilibAnnotations()
     implementation wpi.java.deps.wpilib()
     implementation wpi.java.vendor.java()
+    implementation "org.wpilib.apriltag:apriltag-java:2027.0.0-alpha-8"
+    implementation "org.wpilib.cameraserver:cameraserver-java:2027.0.0-alpha-8"
+    implementation "org.wpilib.cscore:cscore-java:2027.0.0-alpha-8"
+    implementation "org.wpilib.thirdparty.opencv:opencv-java:2027-4.13.0-3"
 
     systemcoreDebug wpi.java.deps.wpilibJniDebug(wpi.platforms.systemcore)
     systemcoreDebug wpi.java.vendor.jniDebug(wpi.platforms.systemcore)

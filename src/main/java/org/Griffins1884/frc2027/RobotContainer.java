@@ -35,10 +35,7 @@ import org.Griffins1884.frc2027.simulation.maple.Rebuilt2026FieldModel;
 import org.Griffins1884.frc2027.simulation.visualization.RobotStateVisualizer;
 import org.Griffins1884.frc2027.subsystems.Superstructure;
 import org.Griffins1884.frc2027.subsystems.swerve.*;
-import org.Griffins1884.frc2027.subsystems.vision.AprilTagVisionIOLimelight;
-import org.Griffins1884.frc2027.subsystems.vision.AprilTagVisionIONorthstar;
-import org.Griffins1884.frc2027.subsystems.vision.Vision;
-import org.Griffins1884.frc2027.subsystems.vision.VisionIO;
+import org.Griffins1884.frc2027.subsystems.vision.*;
 import org.json.simple.parser.ParseException;
 import org.littletonrobotics.junction.Logger;
 import org.littletonrobotics.junction.networktables.LoggedNetworkChooser;
@@ -168,19 +165,34 @@ public class RobotContainer implements AutoCloseable {
                     },
                     LEFT_CAM_ENABLED
                         ? (IS_LIMELIGHT
-                            ? new AprilTagVisionIOLimelight(LEFT_CAM_CONSTANTS, drive)
+                            ? MODE.equals(GlobalConstants.RobotMode.REAL)
+                                ? (new AprilTagVisionIOLimelight(LEFT_CAM_CONSTANTS, drive))
+                                : (new VisionIOSim(
+                                    LEFT_CAM_CONSTANTS,
+                                    drive::getPose,
+                                    mapleDriveSimulation::getSimulatedDriveTrainPose))
                             : new AprilTagVisionIONorthstar(
                                 LEFT_CAM_CONSTANTS, LEFT_CAM_NORTHSTAR_CONFIG, drive))
                         : new VisionIO() {},
                     RIGHT_CAM_ENABLED
                         ? (IS_LIMELIGHT
-                            ? new AprilTagVisionIOLimelight(RIGHT_CAM_CONSTANTS, drive)
+                            ? MODE.equals(GlobalConstants.RobotMode.REAL)
+                                ? (new AprilTagVisionIOLimelight(RIGHT_CAM_CONSTANTS, drive))
+                                : (new VisionIOSim(
+                                    RIGHT_CAM_CONSTANTS,
+                                    drive::getPose,
+                                    mapleDriveSimulation::getSimulatedDriveTrainPose))
                             : new AprilTagVisionIONorthstar(
                                 RIGHT_CAM_CONSTANTS, RIGHT_CAM_NORTHSTAR_CONFIG, drive))
                         : new VisionIO() {},
                     MIDDLE_RIGHT_CAM_ENABLED
                         ? (IS_LIMELIGHT
-                            ? new AprilTagVisionIOLimelight(MIDDLE_RIGHT_CAM_CONSTANTS, drive)
+                            ? MODE.equals(GlobalConstants.RobotMode.REAL)
+                                ? (new AprilTagVisionIOLimelight(MIDDLE_RIGHT_CAM_CONSTANTS, drive))
+                                : (new VisionIOSim(
+                                    MIDDLE_RIGHT_CAM_CONSTANTS,
+                                    drive::getPose,
+                                    mapleDriveSimulation::getSimulatedDriveTrainPose))
                             : new AprilTagVisionIONorthstar(
                                 MIDDLE_RIGHT_CAM_CONSTANTS,
                                 MIDDLE_RIGHT_CAM_NORTHSTAR_CONFIG,
